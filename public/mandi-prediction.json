@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "generatedAtIso": "2027-01-01T11:37:30.059Z",
+  "generatedAtIso": "2027-01-01T13:06:03.172Z",
   "model": "Trend + seasonality + volatility",
   "sourceName": "Agmarknet",
   "sourceUrl": "https://agmarknet.gov.in/home",
